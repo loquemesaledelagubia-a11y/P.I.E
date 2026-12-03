@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>P.I.E. — Presencia, Imperio y Espiritualidad en el Arte de las Primeras Civilizaciones — Fábrica Fagus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f5;
+      --surface-dark: #111111;
+      --ink: #111111;
+      --muted: #555555;
+      --border: #d8d8d4;
+      --serif: "Newsreader", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      border: 2px solid var(--ink);
+      padding: 0.25rem 0.6rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      flex-wrap: wrap;
+    }
+    .nav-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .hero {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .hero-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 3rem;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+    .kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.1rem, 4vw, 3.4rem);
+      line-height: 1.08;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--ink);
+      max-width: 66ch;
+      margin-bottom: 1.25rem;
+    }
+    .hero-meta-box {
+      border-left: 3px solid var(--ink);
+      padding-left: 1rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .venue-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1rem;
+    }
+    .venue-card img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: contain;
+      background: #eaeae6;
+      display: block;
+      margin-bottom: 0.85rem;
+    }
+    .venue-card h2 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 0.25rem;
+    }
+    .venue-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .venue-card p { font-size: 0.88rem; color: #222; }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 0.65rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .section-head h2 {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 500;
+    }
+
+    .blocks-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .block-box {
+      border: 1px solid var(--border);
+      padding: 1.35rem;
+      background: var(--bg);
+    }
+    .block-box .room {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .block-box h3 {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+    .block-box p { font-size: 0.9rem; color: #2b2b2b; }
+
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.25rem;
+    }
+    .filter-btn {
+      border: 1px solid var(--ink);
+      background: var(--bg);
+      color: var(--ink);
+      padding: 0.45rem 0.95rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .work-item {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+    .piece-frame {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0.85rem;
+    }
+    .piece-badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .piece-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 0.22rem 0.55rem;
+    }
+    .view-toggle {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .img-stage {
+      width: 100%;
+      background: #141414;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .piece-frame img {
+      width: 100%;
+      height: auto;
+      max-height: 460px;
+      object-fit: contain;
+      display: block;
+    }
+    .zoomable {
+      cursor: zoom-in;
+      transition: opacity 0.18s ease;
+    }
+    .zoomable:hover { opacity: 0.92; }
+
+    .piece-caption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.65rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      align-items: baseline;
+    }
+    .zoom-hint {
+      font-size: 0.73rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .work-meta-top {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .work-title {
+      font-family: var(--serif);
+      font-size: 1.85rem;
+      line-height: 1.15;
+      font-weight: 500;
+      margin-bottom: 0.3rem;
+    }
+    .work-subtitle {
+      font-style: italic;
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .spec-list {
+      list-style: none;
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+      margin-bottom: 1.15rem;
+    }
+    .spec-list li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .spec-list strong { font-weight: 600; }
+
+    details {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0.85rem 1rem;
+      margin-top: 0.75rem;
+    }
+    summary {
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    details[open] summary { margin-bottom: 0.7rem; }
+    .dossier-block { font-size: 0.9rem; margin-bottom: 0.85rem; }
+    .dossier-block h4 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    .bib-mini { padding-left: 1.1rem; font-size: 0.84rem; color: #2b2b2b; }
+    .bib-mini li { margin-bottom: 0.35rem; }
+
+    .plan-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    .plan-grid img {
+      width: 100%;
+      height: auto;
+      max-height: 620px;
+      object-fit: contain;
+      border: 1px solid var(--border);
+      display: block;
+      background: var(--surface);
+    }
+    .plan-notes { list-style: disc; padding-left: 1.2rem; font-size: 0.92rem; }
+    .plan-notes li { margin-bottom: 0.65rem; }
+
+    .bib-list {
+      padding-left: 1.25rem;
+      font-size: 0.88rem;
+      columns: 2;
+      column-gap: 2.5rem;
+    }
+    .bib-list li { margin-bottom: 0.6rem; break-inside: avoid; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface-dark);
+      color: #e6e6e2;
+      padding: 2rem 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(10, 10, 10, 0.94);
+      padding: 2rem 1.5rem;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.5rem;
+      background: #ffffff;
+      color: #111111;
+      border: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.85rem;
+      cursor: pointer;
+    }
+    .lightbox-close:hover {
+      background: #e5e5e0;
+    }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #000;
+    }
+    .lightbox-caption {
+      color: #e8e8e4;
+      font-size: 0.9rem;
+      max-width: 80ch;
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner, .blocks-grid, .work-item, .plan-grid { grid-template-columns: 1fr; }
+      .bib-list { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">P.I.E. · FAGUS</a>
+      <nav class="nav-links">
+        <a href="#espacio">Fábrica Fagus</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#plano">Plano Expositivo</a>
+        <a href="#bibliografia">Bibliografía</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="espacio">
+    <div class="hero-inner">
+      <div>
+        <div class="kicker">Una lectura anatómica, simbólica y museográfica del pie más allá de la locomoción</div>
+        <h1>P.I.E. — Presencia, Imperio y Espiritualidad en el Arte de las Primeras Civilizaciones</h1>
+        <p class="hero-lead">
+          La exposición P.I.E., Presencia, Imperio y Espiritualidad en el Arte de las primeras
+          civilizaciones, reúne una selección de seis piezas icónicas que abordan el pie desde
+          perspectivas que superan sus funciones locomotora o sustentante y se adentran en
+          interpretaciones culturales, simbólicas y artísticas.
+        </p>
+        <div class="hero-meta-box">
+          <strong>Sede expositiva:</strong> Fábrica Fagus (Fagus-Werk) — Alfeld an der Leine, Alemania · Patrimonio Mundial de la UNESCO (2011) · Walter Gropius y Adolf Meyer.
+        </div>
+      </div>
+
+      <aside class="venue-card">
+        <img
+          class="zoomable"
+          data-img-base="fagus_factory"
+          alt="Fábrica Fagus (Fagus-Werk)"
+          data-caption="Fábrica Fagus (Fagus-Werk) — Alfeld an der Leine, Alemania · Patrimonio Mundial de la UNESCO (2011) (Walter Gropius y Adolf Meyer)"
+        />
+        <h2>Fábrica Fagus (Fagus-Werk)</h2>
+        <div class="venue-sub">Alfeld an der Leine, Alemania · Patrimonio Mundial de la UNESCO (2011)</div>
+        <p>
+          Diseñada por Walter Gropius y Adolf Meyer y declarada Patrimonio Mundial de la UNESCO en 2011,
+          la Fábrica Fagus es un hito pionero de la arquitectura moderna dedicado originalmente a la fabricación
+          de hormas de calzado.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <main class="container" id="catalogo">
+    <div class="section-head">
+      <h2>Bloques Temáticos y Catálogo de Obras</h2>
+      <span style="font-size: 0.85rem; color: var(--muted);">6 piezas · 3 ámbitos conceptuales</span>
+    </div>
+
+    <div class="blocks-grid">
+      <article class="block-box">
+        <div class="room">Sala 1</div>
+        <h3>Presencia</h3>
+        <p>
+          Se tratra de una lectura de la extremidad desde un punto de vista
+          humano y artístico, anatómico y estructural.
+        </p>
+      </article>
+      <article class="block-box">
+        <div class="room">Sala 2</div>
+        <h3>Imperio</h3>
+        <p>
+          Manifestación y propaganda del poder a través de la imagen: posiciones del pie y gestos
+          de dominio y sometimiento cuyo lenguaje simbólico sigue siendo legible hoy en día.
+        </p>
+      </article>
+      <article class="block-box">
+        <div class="room">Sala 3</div>
+        <h3>Espiritualidad</h3>
+        <p>
+          Significado simbólico y religioso de la presencia  o, en algunos casos, la inexistencia del pie ,
+          en diálogo con ritos de fertilidad, curación y protección.
+        </p>
+      </article>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filtrar obras por bloque temático">
+      <button class="filter-btn active" data-filter="all">Todas (6)</button>
+      <button class="filter-btn" data-filter="presencia">Presencia (2)</button>
+      <button class="filter-btn" data-filter="imperio">Imperio (2)</button>
+      <button class="filter-btn" data-filter="espiritualidad">Espiritualidad (2)</button>
+    </div>
+
+    <div id="works-list">
+      <!-- 1. Huellas de homínidos de Laetoli -->
+      <article class="work-item" data-block="presencia">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="laetoli_original"
+              data-ai-base="laetoli_ai"
+              data-orig-cap="Pieza / registro de referencia: huellas de homínidos de Laetoli."
+              data-ai-cap="Propuesta generada con IA a partir de las indicaciones museográficas: plataforma horizontal rasante, escenografía de sabana seca y lectura interpretativa."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="laetoli_original"
+              alt="Huellas de homínidos de Laetoli — Pieza original"
+              data-caption="Pieza / registro de referencia: huellas de homínidos de Laetoli."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza / registro de referencia: huellas de homínidos de Laetoli.</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Presencia · Sala 1 · Instalación 1</div>
+          <h3 class="work-title">Huellas de homínidos de Laetoli</h3>
+          <div class="work-subtitle">Registro fósil de bipedestación en toba volcánica</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> Aprox. 3,66 millones de años</li>
+            <li><strong>Procedencia / Institución:</strong> Olduvai Gorge Museum (Laetoli / Garganta de Olduvai, Tanzania)</li>
+            <li><strong>Técnica y materiales:</strong> Original: registro fósil en toba volcánica. Pieza expuesta: réplica en resina epoxi (tramo original de 27 m; réplica de 3 m).</li>
+            <li><strong>Naturaleza en la muestra:</strong> Réplica de resina epoxi realizada a partir de moldes del Olduvai Gorge Museum antes de volver a cubrir el yacimiento para su conservación.</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Plataforma horizontal a ras de suelo integrada en un decorado de sabana seca (pastizal y matorral bajo) que preserva la visibilidad de las huellas.</p>
+                <p><strong>Iluminación:</strong> Iluminación natural compatible con la recreación de flora junto a luz rasante artificial que realza el relieve de las pisadas.</p>
+                <p><strong>Escenografía:</strong> Tonalidades terrosas, vegetación baja y seca de sabana, sin invadir el campo visual de las huellas.</p>
+                <p><strong>Accesibilidad:</strong> Recorrido perimetral que permite rodear la instalación sin pisar la plataforma.</p>
+                <p><strong>Recursos interpretativos:</strong> Simulación en vídeo que recrea el momento en que los homínidos dejaron el registro.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Abre el recorrido como testimonio fundacional de la condición humana y reflexión sobre la evolución y la importancia estructural del pie. Aunque no constituye una obra artística en sentido estricto, contextualiza el origen de la bipedestación, la apertura al horizonte y la liberación de las manos hacia prácticas creativas.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>FEDERICO MANSILLA, Javier Rúiz et al. "The speed and displacement of the Laetoli Site G track-maker hominins", Ichnos, 3-4 (2023), pp. 205-217.</li>
+                  <li>GETTY CONSERVATION INSTITUTE, The Laetoli Conservation Project: A Visual Summary. A Collaboration of the Tanzanian Department of Antiquities and the Getty Conservation Institute (1993-1998), Los Ángeles, Getty Conservation Institute, 2011.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- 2. Doríforo de Policleto -->
+      <article class="work-item" data-block="presencia">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="doriforo_original"
+              data-ai-base="doriforo_ai"
+              data-orig-cap="Pieza de referencia: Doríforo de Policleto (copia romana en mármol, MANN)."
+              data-ai-cap="Propuesta generada con IA: cortinaje circular negro que oculta la escultura y deja visibles únicamente los pies y la peana bajo iluminación rasante."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="doriforo_original"
+              alt="Doríforo de Policleto — Pieza original"
+              data-caption="Pieza de referencia: Doríforo de Policleto (copia romana en mármol, MANN)."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza de referencia: Doríforo de Policleto (copia romana en mármol, MANN).</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Presencia · Sala 1 · Instalación 2</div>
+          <h3 class="work-title">Doríforo de Policleto</h3>
+          <div class="work-subtitle">Canon, apoyo y distribución del peso en la escultura clásica</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> Original en bronce: ca. 450–440 a. C. (Policleto de Argos); copia romana en mármol de Pompeya</li>
+            <li><strong>Procedencia / Institución:</strong> Museo Arqueológico Nacional de Nápoles (MANN)</li>
+            <li><strong>Técnica y materiales:</strong> Copia romana en mármol blanco de Carrara sobre original griego en bronce (aprox. 2,12 m de altura).</li>
+            <li><strong>Naturaleza en la muestra:</strong> Pieza original cedida por el Museo Arqueológico Nacional de Nápoles (conserva cabeza, torso, ambas piernas y tronco de apoyo).</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Ocultación temporal tras un cortinaje circular negro que deja a la vista únicamente los pies y la peana, con apertura diaria de unos minutos para revelar la figura completa.</p>
+                <p><strong>Iluminación:</strong> Focos rasantes desde el suelo centrados en los pies, que reorientan su haz para iluminar toda la escultura durante la apertura.</p>
+                <p><strong>Escenografía:</strong> Cortinaje negro perimetral circular que genera intriga, expectación y focalización anatómica.</p>
+                <p><strong>Accesibilidad:</strong> Visión frontal sin restricciones.</p>
+                <p><strong>Recursos interpretativos:</strong> Sin cartelería ni recursos complementarios adicionales, con el fin de intensificar la expectación y el descubrimiento.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Completa el bloque de Presencia ofreciendo una lectura complementaria a Laetoli: el pie como base estructural del equilibrio, la ponderación y el Canon de Policleto. Al retrasar la contemplación integral, obliga a leer la arquitectura del cuerpo desde su apoyo.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>MUSEUM OF CLASSICAL ARCHAEOLOGY, "Doryphoros", Museum of Classical Archaeology Databases, University of Cambridge. Disponible en: https://museum.classics.cam.ac.uk/collections/casts/doryphoros-0 [Consulta: 2 de diciembre de 2026].</li>
+                  <li>SENGOKU-HAGA, Kyoko, Sae Buseki et al. "Polykleitos and His Followers at Work: How the Doryphoros Was Used", Artistry in Bronze: The Greeks and Their Legacy (XIXth International Congress on Ancient Bronzes), 2017, pp. 87-93.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- 3. Estela de Naram-Sin -->
+      <article class="work-item" data-block="imperio">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="naram_sin_original"
+              data-ai-base="amenhotep_ai"
+              data-orig-cap="Pieza de referencia: Estela de Naram-Sin (Museo del Louvre)."
+              data-ai-cap="Propuesta generada con IA para el frente de IMPERIO: diálogo escenográfico en fondo negro con iluminación inferior entre la Escena del trono de Amenhotep III y la Estela de Naram-Sin."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="naram_sin_original"
+              alt="Estela de Naram-Sin — Pieza original"
+              data-caption="Pieza de referencia: Estela de Naram-Sin (Museo del Louvre)."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza de referencia: Estela de Naram-Sin (Museo del Louvre).</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Imperio · Sala 2 · Instalación 3 (Conjunto Imperio)</div>
+          <h3 class="work-title">Estela de Naram-Sin</h3>
+          <div class="work-subtitle">Jerarquía espacial y el gesto de pisar al adversario</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> Ca. 2250 a. C. · Periodo acadio (reinado de Naram-Sin, ca. 2254–2218 a. C.)</li>
+            <li><strong>Procedencia / Institución:</strong> Museo del Louvre, París (Francia)</li>
+            <li><strong>Técnica y materiales:</strong> Estela de piedra caliza rosa y beige en bajorrelieve (200 cm de alto × 105 cm de ancho × 27 cm de grosor).</li>
+            <li><strong>Naturaleza en la muestra:</strong> Estela original (con requerimientos específicos de conservación y seguridad para su traslado; en el plano se señala también su integración en el frente de estelas y relieves históricos).</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Presentación íntegra en diálogo con el detalle de la tumba de Anen, focalizando la atención en los pies del monarca sobre los vencidos.</p>
+                <p><strong>Iluminación:</strong> Luz artificial rasante que subraya el volumen del bajorrelieve y las jerarquías entre figuras.</p>
+                <p><strong>Escenografía:</strong> Peana a la misma altura que la pintura de Anen ante un fondo negro rotulado con 'IMPERIO'.</p>
+                <p><strong>Accesibilidad:</strong> Altura dispuesta para la observación nítida de los detalles escultóricos.</p>
+                <p><strong>Recursos interpretativos:</strong> Integrada en el recurso audiovisual común dedicado a la iconografía del poder.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Conmemora la victoria sobre los lullubi en los Zagros trascendiendo el episodio bélico: articula el triunfo del orden sobre el caos mediante la ascensión jerárquica del soberano y el gesto de pisar al enemigo derrotado, un código visual de dominación de larga pervivencia.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>ARAÚJO CURATE, Cassio de, "A simbologia da transição nas cenas de personagens da realeza calçados no Egito da segunda metade do Reinado Novo", Revista do Museu de Arqueologia e Etnologia, 17 (2017), pp. 293-304.</li>
+                  <li>MUSÉE DU LOUVRE. "Stèle de Naram-Sin", Catalogue des collections du Musée du Louvre. Disponible en: https://collections.louvre.fr/en/ark:/53355/cl010123450 [Consulta: 2 de diciembre de 2026].</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- 4. Escena del trono de Amenhotep III -->
+      <article class="work-item" data-block="imperio">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="amenhotep_original"
+              data-ai-base="amenhotep_ai"
+              data-orig-cap="Pieza de referencia: Escena del trono de Amenhotep III (Tumba de Anen, TT 120)."
+              data-ai-cap="Propuesta generada con IA para el frente de IMPERIO: montaje en fondo negro con iluminación inferior junto a la Estela de Naram-Sin."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="amenhotep_original"
+              alt="Escena del trono de Amenhotep III (Tumba de Anen, TT 120) — Pieza original"
+              data-caption="Pieza de referencia: Escena del trono de Amenhotep III (Tumba de Anen, TT 120)."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza de referencia: Escena del trono de Amenhotep III (Tumba de Anen, TT 120).</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Imperio · Sala 2 · Instalación 3 (Conjunto Imperio)</div>
+          <h3 class="work-title">Escena del trono de Amenhotep III (Tumba de Anen, TT 120)</h3>
+          <div class="work-subtitle">El faraón como león alado pisoteando a los enemigos tradicionales</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> XVIII Dinastía, reinado de Amenhotep III (1390–1353 a. C.)</li>
+            <li><strong>Procedencia / Institución:</strong> Tumba tebana TT 120 de Anen, Sheikh Abd el-Qurna, Luxor (Egipto)</li>
+            <li><strong>Técnica y materiales:</strong> Original: pintura mural al temple seco sobre mortero de yeso o barro (mural completo de 142,4 × 206,8 cm). </li>
+            <li><strong>Naturaleza en la muestra:</strong> Réplica pictórica del detalle mural sobre panel de poliuretano, que permite aislar el lateral del trono y el sometimiento de los enemigos.</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Montaje conjunto con la Estela de Naram-Sin en un espacio oscuro que enfatiza el control y el sometimiento mediante la pisada.</p>
+                <p><strong>Iluminación:</strong> Iluminación artificial desde el suelo, potente para definir contornos, pigmentos y detalles.</p>
+                <p><strong>Escenografía:</strong> Peana a la altura del visitante sobre fondo negro rotulado con 'Imperio', compartiendo eje con la Estela de Naram-Sin.</p>
+                <p><strong>Accesibilidad:</strong> Altura concebida para la contemplación cercana.</p>
+                <p><strong>Recursos interpretativos:</strong> Audiovisual contextual sobre la tumba TT 120 y modelos 3D comparativos: escultura sedente de Ramsés II (Cat. 1380, Museo Egipcio de Turín) y sandalias decoradas de Tutankamón (Museo Egipcio de El Cairo).</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Demuestra cómo el mobiliario regio vehiculiza ideología política y religiosa: Amenhotep III aparece como león alado aplastando a sus adversarios. Aislar este fragmento permite subrayar una iconografía de autoridad que dialoga directamente con Naram-Sin.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>DAVID, Arlette, "Devouring the Enemy: Ancient Egyptian Metaphors of Domination", The Bulletin of the Australian Centre for Egyptology, 22 (2011), pp. 83-100.</li>
+                  <li>THE METROPOLITAN MUSEUM OF ART. "Amenhotep III and Queen Tiye Enthroned Beneath a Kiosk, Tomb of Anen", Collection. Disponible en: https://www.metmuseum.org/art/collection/search/548566 [Consulta: 2 de diciembre de 2026].</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- 5. Exvoto de pie íbero -->
+      <article class="work-item" data-block="espiritualidad">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="exvoto_original"
+              data-ai-base="exvoto_ai"
+              data-orig-cap="Pieza de referencia: Exvoto de pie íbero en bronce (MAC, inv. 27.536)."
+              data-ai-cap="Propuesta generada con IA: vitrina cúbica iluminada sobre base de tonos terrosos inspirada en los santuarios ibéricos, con cartela interpretativa."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="exvoto_original"
+              alt="Exvoto de pie íbero («Pie coronado por un ave») — Pieza original"
+              data-caption="Pieza de referencia: Exvoto de pie íbero en bronce (MAC, inv. 27.536)."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza de referencia: Exvoto de pie íbero en bronce (MAC, inv. 27.536).</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Espiritualidad · Sala 3 · Instalación 5</div>
+          <h3 class="work-title">Exvoto de pie íbero («Pie coronado por un ave»)</h3>
+          <div class="work-subtitle">Ofrenda anatómica, fertilidad y tránsito en la toréutica ibérica</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> Época ibérica (aprox. siglos IV–II a. C.)</li>
+            <li><strong>Procedencia / Institución:</strong> Museo de Arqueología de Cataluña (MAC, antiguo Museo Arqueológico de Barcelona), inv. 27.536 (vinculable al entorno de Cueva de la Lobera, Castellar, Jaén)</li>
+            <li><strong>Técnica y materiales:</strong> Fundición en bronce (toréutica ibérica); pequeño formato.</li>
+            <li><strong>Naturaleza en la muestra:</strong> Pieza original en bronce, de formato reducido y resistencia material propicia para su exhibición.</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Vitrina individual que permite la contemplación integral desde todos los ángulos, articulada en torno a la lectura de Lourdes Prados sobre vida-muerte y el viaje al Más Allá.</p>
+                <p><strong>Iluminación:</strong> Luz artificial controlada que resalta el volumen y la superficie del bronce.</p>
+                <p><strong>Escenografía:</strong> Acabados y tonalidades terrosas evocadoras de los santuarios ibéricos.</p>
+                <p><strong>Accesibilidad:</strong> Urna transparente de proximidad para observar forma y detalles sin barreras.</p>
+                <p><strong>Recursos interpretativos:</strong> Fotografía ampliada del exvoto y texto explicativo sobre el vínculo simbólico entre el pie y el ave.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Como ofrenda anatómica votiva, remite a peticiones de curación, agradecimiento o protección; la paloma que corona el pie izquierdo introduce connotaciones de divinidades femeninas, fertilidad y regeneración. En diálogo con la Venus de Willendorf, enlaza lo votivo, lo fecundo y lo apotropaico en el mundo terrenal y en el más allá.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>PRADOS TORREIRA, Lourdes, "Un viaje seguro: Las representaciones de pies y aves en la iconografía de época ibérica", CuPAUAM, 30 (2004), pp. 91-104.</li>
+                  <li>RODRÍGUEZ OLIVA, Pedro, "Representaciones de pies en el arte antiguo de los territorios malacitanos", Baetica. Estudios de Arte, Geografía e Historia, 10 (1987), pp. 189-209.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <!-- 6. Venus de Willendorf -->
+      <article class="work-item" data-block="espiritualidad">
+        <div class="piece-frame">
+          <div class="piece-badge-row">
+            <span class="piece-tag">Pieza original</span>
+            <button
+              type="button"
+              class="view-toggle"
+              data-orig-base="venus_original"
+              data-ai-base="venus_ai"
+              data-orig-cap="Pieza de referencia: Venus de Willendorf (Museo de Historia Natural de Viena)."
+              data-ai-cap="Propuesta generada con IA: cabina/vitrina oscura con apertura superior y apoyo interpretativo que facilita la lectura frontal y cenital."
+              data-mode="orig"
+              onclick="toggleImage(this)"
+            >
+              Ver propuesta generada con IA
+            </button>
+          </div>
+          <div class="img-stage">
+            <img
+              class="zoomable"
+              data-img-base="venus_original"
+              alt="Venus de Willendorf — Pieza original"
+              data-caption="Pieza de referencia: Venus de Willendorf (Museo de Historia Natural de Viena)."
+            />
+          </div>
+          <div class="piece-caption">
+            <span class="caption-text">Pieza de referencia: Venus de Willendorf (Museo de Historia Natural de Viena).</span>
+            <span class="zoom-hint">[Clic para ampliar]</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="work-meta-top">Espiritualidad · Sala 3 · Instalación 4</div>
+          <h3 class="work-title">Venus de Willendorf</h3>
+          <div class="work-subtitle">Autorretrato cenital, estilización anatómica y lo sagrado paleolítico</div>
+
+          <ul class="spec-list">
+            <li><strong>Cronología:</strong> Paleolítico superior, periodo Gravetiense (aprox. 29.500 años de antigüedad)</li>
+            <li><strong>Procedencia / Institución:</strong> Museo de Historia Natural de Viena (hallada en Willendorf, Austria)</li>
+            <li><strong>Técnica y materiales:</strong> Escultura de bulto redondo tallada en piedra caliza (aprox. 11 cm de altura).</li>
+            <li><strong>Naturaleza en la muestra:</strong> Pieza original cedida por el Museo de Historia Natural de Viena, sujeta a estrictos protocolos de conservación y seguridad por su formato y material.</li>
+          </ul>
+
+          <details open>
+            <summary>Propuesta museográfica y montaje</summary>
+            <div style="margin-top: 0.5rem;">
+              <div class="dossier-block">
+                <p><strong>Formato:</strong> Vitrina individual concebida para una doble lectura —frontal tradicional y cenital—, contrastando las hipótesis de fertilidad/divinidad femenina con la propuesta de autorretrato de LeRoy McDermott.</p>
+                <p><strong>Iluminación:</strong> Iluminación artificial focalizada para modelar el volumen de la figura.</p>
+                <p><strong>Escenografía:</strong> Vitrina-pozo con fondo negro en sus paramentos y apertura superior para la observación cenital.</p>
+                <p><strong>Accesibilidad:</strong> Altura adaptada para facilitar tanto la vista frontal como la cenital.</p>
+                <p><strong>Recursos interpretativos:</strong> Texto sobre el contexto arqueológico y desarrollo específico de la hipótesis del autorretrato.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Comentario histórico-artístico y museográfico</h4>
+                <p>Pieza germinal del proyecto P.I.E.: aunque los pies apenas aparecen esbozados o simplificados frente al tratamiento volumétrico del torso, caderas y muslos, la hipótesis de LeRoy McDermott (mirada descendente del propio cuerpo) justifica su presencia y abre una reflexión crítica sobre percepción, anatomía y representación.</p>
+              </div>
+              <div class="dossier-block">
+                <h4>Bibliografía de la obra</h4>
+                <ul class="bib-mini">
+                  <li>MCDERMOTT, LeRoy, "Self-Representation in Upper Paleolithic Female Figurines", Current Anthropology, 2 (1996), pp. 227-275.</li>
+                  <li>MUSSI, Margherita, "Las representaciones femeninas del Paleolítico superior", Arte sin artistas. Una mirada al Paleolítico, (2012), pp. 418-437.</li>
+                  <li>NATURHISTORISCHES MUSEUM WIEN: Anthropomorphe Steinfigur - Venus von Willendorf. Disponible en: https://objects.nhm.at/NHMW-PRAE-44686 [Consulta: 30 de noviembre de 2026].</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <section class="container" id="plano" style="border-top: 1px solid var(--border);">
+    <div class="section-head">
+      <h2>Plano Expositivo</h2>
+      <span style="font-size: 0.85rem; color: var(--muted);">Planta adaptada de la Fábrica Fagus</span>
+    </div>
+    <div class="plan-grid">
+      <img
+        class="zoomable"
+        data-img-base="plano_expositivo"
+        alt="Plano de Distribución Expositiva — Fábrica Fagus"
+        data-caption="Plano de Distribución Expositiva — Fábrica Fagus"
+      />
+      <div>
+        <h3 style="font-family: var(--serif); font-size: 1.45rem; font-weight: 500; margin-bottom: 0.8rem;">
+          Plano de Distribución Expositiva — Fábrica Fagus
+        </h3>
+        <ul class="plan-notes">
+          <li>Entrada y recorrido articulado en Sala 1 (Presencia: 1. Diorama y foso de huellas prehistóricas; 2. Instalación circular: Doríforo bajo cortinas).</li>
+          <li>Sala 2 (Imperio: 3. Estelas y relieves históricos / conjunto Naram-Sin y Amenhotep III).</li>
+          <li>Sala 3 (Espiritualidad: 4. Venus de Willendorf en cabina expositiva; 5. Exvoto íbero en vitrina) y Salida.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="bibliografia" style="border-top: 1px solid var(--border);">
+    <div class="section-head">
+      <h2>Bibliografía General</h2>
+      <span style="font-size: 0.85rem; color: var(--muted);">Fuentes académicas y recursos documentales</span>
+    </div>
+    <ol class="bib-list">
+      <li>ARAÚJO CURATE, Cassio de, "A simbologia da transição nas cenas de personagens da realeza calçados no Egito da segunda metade do Reinado Novo", Revista do Museu de Arqueologia e Etnologia, 17 (2017), pp. 293-304.</li>
+      <li>DAVID, Arlette, "Devouring the Enemy: Ancient Egyptian Metaphors of Domination", The Bulletin of the Australian Centre for Egyptology, 22 (2011), pp. 83-100.</li>
+      <li>FEDERICO MANSILLA, Javier Rúiz et al. "The speed and displacement of the Laetoli Site G track-maker hominins", Ichnos, 3-4 (2023), pp. 205-217.</li>
+      <li>GETTY CONSERVATION INSTITUTE, The Laetoli Conservation Project: A Visual Summary. A Collaboration of the Tanzanian Department of Antiquities and the Getty Conservation Institute (1993-1998), Los Ángeles, Getty Conservation Institute, 2011.</li>
+      <li>MCDERMOTT, LeRoy, "Self-Representation in Upper Paleolithic Female Figurines", Current Anthropology, 2 (1996), pp. 227-275.</li>
+      <li>MUSSI, Margherita, "Las representaciones femeninas del Paleolítico superior", Arte sin artistas. Una mirada al Paleolítico, (2012), pp. 418-437.</li>
+      <li>PRADOS TORREIRA, Lourdes, "Un viaje seguro: Las representaciones de pies y aves en la iconografía de época ibérica", CuPAUAM, 30 (2004), pp. 91-104.</li>
+      <li>RODRÍGUEZ OLIVA, Pedro, "Representaciones de pies en el arte antiguo de los territorios malacitanos", Baetica. Estudios de Arte, Geografía e Historia, 10 (1987), pp. 189-209.</li>
+      <li>SENGOKU-HAGA, Kyoko, Sae Buseki et al. "Polykleitos and His Followers at Work: How the Doryphoros Was Used", Artistry in Bronze: The Greeks and Their Legacy (XIXth International Congress on Ancient Bronzes), 2017, pp. 87-93.</li>
+      <li>MUSÉE DU LOUVRE. "Stèle de Naram-Sin", Catalogue des collections du Musée du Louvre. Disponible en: https://collections.louvre.fr/en/ark:/53355/c1010123450 [Consulta: 2 de diciembre de 2026].</li>
+      <li>MUSEUM OF CLASSICAL ARCHAEOLOGY, "Doryphoros", Museum of Classical Archaeology Databases, University of Cambridge. Disponible en: https://museum.classics.cam.ac.uk/collections/casts/doryphoros-0 [Consulta: 2 de diciembre de 2026].</li>
+      <li>NATURHISTORISCHES MUSEUM WIEN: Anthropomorphe Steinfigur - Venus von Willendorf. Disponible en: https://objects.nhm.at/NHMW-PRAE-44686 [Consulta: 30 de noviembre de 2026].</li>
+      <li>THE METROPOLITAN MUSEUM OF ART. "Amenhotep III and Queen Tiye Enthroned Beneath a Kiosk, Tomb of Anen", Collection. Disponible en: https://www.metmuseum.org/art/collection/search/548566 [Consulta: 2 de diciembre de 2026].</li>
+      <li>UNESCO INSTITUTE (2011): Fagus Factory - Nomination for Inscription on the UNESCO World Heritage List (Expediente de candidatura n.º 1368). UNESCO World Heritage Centre. Disponible en: https://whc.unesco.org/uploads/nominations/1368.pdf [Consulta: 2 de diciembre de 2026].</li>
+    </ol>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>P.I.E. — Presencia, Imperio y Espiritualidad en el Arte de las Primeras Civilizaciones</strong> · Montaje en Fábrica Fagus</div>
+      <div>Catálogo digital y propuesta museográfica · Manuel Elias Velasco Prieto</div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen">
+    <button type="button" class="lightbox-close" id="lightbox-close">Cerrar ✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <script>
+    const CANDIDATE_EXTS = [".webp", ".png", ".jpg", ".jpeg", ".gif", ""];
+
+    function loadImageByBase(imgEl, baseName) {
+      if (!baseName) return;
+      const candidates = CANDIDATE_EXTS.map((ext) => `images/${baseName}${ext}`);
+      let idx = 0;
+
+      imgEl.onerror = function () {
+        idx += 1;
+        if (idx < candidates.length) {
+          imgEl.src = candidates[idx];
+        } else {
+          imgEl.onerror = null;
+        }
+      };
+
+      imgEl.src = candidates[0];
+    }
+
+    document.querySelectorAll("img[data-img-base]").forEach((img) => {
+      loadImageByBase(img, img.dataset.imgBase);
+    });
+
+    const buttons = document.querySelectorAll(".filter-btn");
+    const items = document.querySelectorAll(".work-item");
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        buttons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        items.forEach((item) => {
+          const match = filter === "all" || item.dataset.block === filter;
+          item.style.display = match ? "" : "none";
+        });
+      });
+    });
+
+    function toggleImage(btn) {
+      const frame = btn.closest(".piece-frame");
+      const img = frame.querySelector("img");
+      const badge = frame.querySelector(".piece-tag");
+      const captionEl = frame.querySelector(".caption-text");
+
+      if (btn.dataset.mode === "orig") {
+        loadImageByBase(img, btn.dataset.aiBase);
+        img.dataset.caption = btn.dataset.aiCap;
+        captionEl.textContent = btn.dataset.aiCap;
+        badge.textContent = "Propuesta generada con IA";
+        btn.textContent = "Ver pieza original";
+        btn.dataset.mode = "ai";
+      } else {
+        loadImageByBase(img, btn.dataset.origBase);
+        img.dataset.caption = btn.dataset.origCap;
+        captionEl.textContent = btn.dataset.origCap;
+        badge.textContent = "Pieza original";
+        btn.textContent = "Ver propuesta generada con IA";
+        btn.dataset.mode = "orig";
+      }
+    }
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    document.querySelectorAll("img.zoomable").forEach((img) => {
+      img.addEventListener("click", () => {
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = img.dataset.caption || img.alt || "";
+        lightbox.classList.add("open");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImg.src = "";
+    }
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
